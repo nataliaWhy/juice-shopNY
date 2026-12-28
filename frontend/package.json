@@ -39,7 +39,7 @@
     "@winarg/ngx-text-diff": "^19.0.1",
     "canvas-confetti": "^1.9.3",
     "codemirror": "^5.65.14",
-    "codemirror-solidity": "^0.2.5",
+    "codemirror-solidity": "^0.5.1",
     "cookieconsent": "^3.1.1",
     "ethers": "^5.7.2",
     "file-saver": "^2.0.2",
@@ -61,7 +61,7 @@
     "solidity-browser-compiler": "^1.1.0",
     "tslib": "^2.5.0",
     "typescript": "~5.8.2",
-    "zone.js": "~0.15.0"
+    "zone.js": "~0.16.4"
   },
   "devDependencies": {
     "@angular/language-service": "^20.1.0",
